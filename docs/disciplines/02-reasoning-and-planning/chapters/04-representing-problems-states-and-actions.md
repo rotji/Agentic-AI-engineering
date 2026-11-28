@@ -1,6 +1,6 @@
 # Chapter 4 — Representing Problems, States and Actions
 
-**Status:** In progress; subsections 4.1–4.3 covered.
+**Status:** Complete; subsections 4.1–4.5 covered.
 
 ## Purpose
 
@@ -11,8 +11,8 @@ Learn how to describe the situation an agent is reasoning about and the possible
 1. **4.1 Problem and Environment Representation:** Covered.
 2. **4.2 Current State, Goal State and State Changes:** Covered.
 3. **4.3 Actions, Preconditions and Effects:** Covered.
-4. **4.4 Constraints, Resources, Time and Dependencies:** Planned.
-5. **4.5 State Spaces, Trees and Graphs as Planning Representations:** Planned.
+4. **4.4 Constraints, Resources, Time and Dependencies:** Covered.
+5. **4.5 State Spaces, Trees and Graphs as Planning Representations:** Covered.
 
 ---
 
@@ -1036,3 +1036,224 @@ This is the central discipline of subsection 4.3: represent what an action requi
 ## Chapter 4 progress
 
 Subsections 4.1, Problem and Environment Representation; 4.2, Current State, Goal State and State Changes; and 4.3, Actions, Preconditions and Effects, are covered. Next: **4.4 Constraints, Resources, Time and Dependencies**.
+
+
+---
+
+## 4.4 Constraints, Resources, Time and Dependencies
+
+### Core question
+
+A possible action is not necessarily a feasible action. A plan must account for what is allowed, what is available, how long work takes and which tasks depend on other tasks.
+
+### 1. Constraints
+
+A **constraint** is a condition or restriction that limits which states, actions or plans are acceptable.
+
+Examples include:
+
+- Geographic or scope limits.
+- Financial and time limits.
+- Technical or data-access restrictions.
+- Legal, privacy, security and safety requirements.
+- Evidence and verification requirements.
+- Authority and approval boundaries.
+
+A **hard constraint** must be satisfied. A plan that violates it is invalid or unacceptable. A **soft constraint** expresses a preference that should be optimised where possible but may be traded off. A preference must not be treated as permission to violate a hard constraint.
+
+### 2. Resources and capacity
+
+Resources are what a task consumes or requires, including money, time, human attention, compute, connectivity, data, tools, equipment, facilities and access.
+
+Distinguish:
+- **Availability:** whether a resource can be accessed at all.
+- **Capacity:** how much of it is available or how much work it can support.
+- **Renewable resources:** can be used again after a period or process, such as staff time or compute capacity.
+- **Consumable resources:** are depleted by use, such as a budget, quota or finite stock.
+
+A plan can be technically possible but infeasible because it exceeds available capacity. For example, an analyst may have access to 100 records but only enough time to verify 20 of them carefully.
+
+### 3. Time
+
+Relevant time properties include start time, duration, deadline, allowed time window, waiting time, expiration and timing relationships between tasks.
+
+Time also affects information quality. An old observation may no longer support a current decision. Refresh information according to the decision's required freshness; do not assume every source must be polled continuously. On-demand, scheduled, near-real-time and real-time approaches should be chosen according to demonstrated need, consistent with the project's real-time capability principle.
+
+### 4. Dependencies
+
+A **dependency** exists when one task, action or condition relies on another.
+
+Common forms:
+- **Sequential:** task B cannot start until task A is complete.
+- **Parallel:** tasks can proceed independently at the same time.
+- **Conditional:** a task is required only if a condition or outcome occurs.
+- **External:** progress depends on a person, organisation, service or event outside the agent's control.
+
+Dependencies are not the same as constraints. A deadline is a time constraint; “verify ownership before classifying the company as confirmed” is a dependency or ordering requirement. “Contact requires human approval” is an authority constraint.
+
+### 5. Combined feasibility
+
+Constraints, resources, time and dependencies interact. A plan is feasible only when its required actions are permitted, necessary resources are available, timing is realistic and dependencies can be satisfied.
+
+Consider an illustrative agricultural buyer investigation:
+
+| Task | Activity | Estimated duration | Dependency |
+|---|---|---:|---|
+| A | Find a candidate buyer | 30 min | None |
+| B | Verify buyer identity | 30 min | A |
+| C | Establish buyer requirements | 45 min | B |
+| D | Identify candidate producers | 60 min | A |
+| E | Verify producer information | 60 min | D |
+| F | Compare requirements and supply | 30 min | C and E |
+| G | Prepare report | 30 min | F |
+
+The buyer and producer branches can partly proceed in parallel after A. The comparison cannot be completed until both branches provide the necessary information. The estimates are illustrative, not measured operating data or a delivery commitment.
+
+### 6. Responding to infeasibility
+
+When a plan cannot proceed, the agent should identify the specific reason and respond within its authority. Options may include using an approved alternative source, reducing scope, scheduling work later, requesting a resource, asking for approval, documenting a blocker or stopping. It must not silently bypass a constraint or claim that a blocked task is complete.
+
+Useful planning statuses include feasible, conditionally feasible, blocked and infeasible. These labels should be defined for the system using them.
+
+A cycle in required must-happen-before dependencies is a warning: if A requires B and B requires A, neither can begin under those rules. The dependency model needs correction or an explicitly permitted way to break the cycle.
+
+### 7. Practical feasibility checklist
+
+Before accepting a plan, ask:
+
+1. Does every action satisfy hard constraints and authority boundaries?
+2. Are the required resources available at sufficient capacity?
+3. Are durations, deadlines and waiting times realistic?
+4. Are dependencies explicit and achievable?
+5. Are external approvals or responses accounted for?
+6. Is information fresh enough for the decision?
+7. Is there a safe response to blocked, failed or delayed work?
+
+**Key principles:** a possible path is not necessarily a feasible path; hard constraints are not optional preferences; resources have availability and capacity; time affects both execution and information freshness; dependencies govern ordering; and blocked work must be reported honestly.
+
+---
+
+## 4.5 State Spaces, Trees and Graphs as Planning Representations
+
+### Core question
+
+When many actions and outcomes are possible, how can an agent represent the different situations it may encounter and the routes from its current state to a goal?
+
+### 1. State spaces
+
+A **state space** is the collection of relevant possible states and the transitions that can connect them. It describes the situations a planning process may encounter, not necessarily every possible condition in the real world.
+
+For an investigation, states might include: no buyer identified; candidate buyer found; buyer verified; requirements established; producers identified; producers verified; requirements and supply matched; and a report reviewed.
+
+A state-space representation helps an agent identify its current position, possible next states, reachable goals, blocked routes and alternative paths.
+
+### 2. Nodes, edges and transitions
+
+A **node** (or vertex) represents a state. An **edge** represents a possible transition between states, often associated with an action or external event. A **path** is a sequence of connected transitions from one state to another.
+
+Keep the concepts distinct:
+- “Buyer verified” is a state.
+- “Check the buyer's registration” is an action.
+- “The registration details match an authoritative record” is a possible resulting condition or effect.
+
+An attempted action does not guarantee a transition. The system must observe and assess the actual result.
+
+### 3. Trees
+
+A **tree** is a graph structure organised around a root, with branches representing alternative paths. It is useful for illustrating decision alternatives, possible outcomes and search paths.
+
+For example, a buyer search may branch into three candidate buyers. One may be verified, another may remain unverified and a third may be rejected. A tree makes the branching alternatives easy to see.
+
+A limitation is that a tree can duplicate a state when different branches reach the same situation.
+
+### 4. Graphs
+
+A **graph** represents states and their connections without requiring each state to have only one parent. Different paths can converge on one shared state.
+
+For example, a company may be discovered through its official website and an industry directory. Both routes can lead to the same verified company identity. A graph can represent that shared state once and connect both discovery routes to it.
+
+Graphs are useful when problems contain alternative routes, shared intermediate states, cycles, repeated situations or multiple ways to reach a goal. A tree is a special form of graph; the two structures are not competing universal choices.
+
+### 5. Important planning vocabulary
+
+| Term | Meaning |
+|---|---|
+| Initial state | The state from which planning begins. |
+| Goal state | A state satisfying the specified goal conditions. |
+| Node | A state represented in the graph. |
+| Edge | A possible transition between states. |
+| Action | An operation that may cause a transition. |
+| Path | A sequence of connected transitions. |
+| Path cost | A measure of the accumulated cost of a path. |
+| Search | Exploring possible states or paths to find a suitable solution. |
+| Branching factor | The number of possible next choices from a state, often expressed as an average. |
+| Depth | The number of transitions from the starting point. |
+| Dead end | A state from which the intended goal cannot be reached through the currently available transitions. |
+
+### 6. State-space growth
+
+The number of possible action sequences can grow quickly as the number of choices and decision levels increases. If each state has five possible actions, a simple full branching illustration gives 1 initial sequence, 5 after one step, 25 after two steps and 125 after three steps.
+
+This is an illustration of branching, not a claim that every real problem has a uniform branching factor. Actual state spaces may contain unavailable actions, converging paths, cycles and constraints that reduce or change the search.
+
+An agent should not explore every imaginable path. It can restrict the representation to relevant states, remove impossible or unauthorised transitions, recognise repeated states, prioritise promising alternatives and stop when a valid goal is reached.
+
+### 7. Cycles and repeated states
+
+A **cycle** occurs when a path returns to a state already encountered. Some cycles are legitimate: a source may need to be revisited after a new publication or new evidence. Other cycles waste resources, such as repeating the same search without any changed condition.
+
+A system should recognise revisited states and ask whether relevant information, evidence, time, permissions or external conditions have changed. A state identifier alone may be insufficient when the environment changes; the representation may need relevant timestamps, versions or evidence context.
+
+### 8. Comparing paths
+
+Two paths may reach the same goal but differ in time, money, resource use, evidence quality, risk, reliability, number of actions and compliance with constraints.
+
+The shortest path is not necessarily the best path. A longer route may be safer or provide stronger evidence. Path evaluation must respect hard constraints before optimising preferences or costs.
+
+### 9. Sector-neutral worked example
+
+An agricultural buyer-intelligence task may begin with no verified buyer or producer match. It can branch into different buyer discovery routes; candidate buyers may be verified, remain unresolved or be rejected. A verified buyer's requirements can then be compared with independently identified and verified producers. A goal test checks whether the required match and report conditions are actually supported.
+
+The same representation pattern can be adapted to healthcare referrals, mining-company due diligence, real-estate assessment or manufacturing supplier matching. The shared planning concepts transfer; domain evidence rules, regulations, permissions, safety controls and validation must be adapted independently.
+
+This example is a conceptual planning model, not evidence that the workflow is already automated or operational.
+
+### 10. Connection to search algorithms
+
+A state space describes the possibilities; a search algorithm determines how to explore them. The following methods are introduced here and will be examined more deeply in the planning and search chapter:
+
+- **Breadth-First Search (BFS):** explores states level by level.
+- **Depth-First Search (DFS):** explores one branch deeply before backtracking.
+- **Uniform-Cost Search:** prioritises paths with the lowest accumulated cost.
+- **Greedy Best-First Search:** prioritises states estimated to be closest to the goal.
+- **A* Search:** combines accumulated path cost with an estimate of remaining cost.
+
+These methods have different assumptions, guarantees and trade-offs. Naming them here does not imply that one is appropriate for every agentic task.
+
+### 11. Partial observability and uncertainty
+
+A state-space diagram can make it appear that an agent knows exactly which state it occupies. Real environments are often only partially observable.
+
+A buyer may appear active online while current operations remain unknown. A licence page may be outdated. A producer listing may not establish current production. The agent may therefore need to represent incomplete knowledge, uncertainty or several possible real-world states.
+
+The agent's information state is not necessarily the real-world state. New observations can update what the agent believes without changing the underlying world. This connects state-space planning to partial observability, belief states, probabilistic reasoning and evidence management, which receive further treatment elsewhere in the curriculum.
+
+### 12. Key principles
+
+- A state space represents relevant possible states and transitions.
+- Nodes represent states; edges represent possible transitions.
+- Actions may cause transitions, but their results must be observed.
+- Trees make branching alternatives clear; graphs also represent shared states and converging paths.
+- A path is not automatically feasible or desirable.
+- Branching and depth affect search effort.
+- Repeated states and cycles need deliberate handling.
+- Evaluate paths using cost, time, risk, evidence, resources and constraints.
+- A goal test checks goal conditions, not merely whether activity occurred.
+- Real-world uncertainty and partial observability must not be hidden by a tidy diagram.
+- Search algorithms explore a state space; they do not remove the need for sound problem formulation and authority controls.
+
+## Chapter 4 completion
+
+Chapter 4 is complete for progression. Subsections 4.1–4.5 established a connected foundation for representing problems, states, actions, feasibility conditions and possible planning paths.
+
+**Next:** Chapter 5 — Task Decomposition and Hierarchical Planning, beginning with 5.1 — From Objectives to Subgoals.
