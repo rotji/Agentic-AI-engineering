@@ -25,11 +25,11 @@ After a chapter or subsection is covered:
 
 ## 3. Integrate learning with practical building
 
-The project is not a theory-only course. The 13 disciplines organise knowledge, but practical work may progress alongside the curriculum.
+The project is not a theory-only course. It is explicitly cross-sector: agriculture is the first practical pilot and current focus, not the limit. The intended sequence is to get the agricultural capability running, then apply the same shared engineering foundation to other sectors through independently validated adaptations. See [Sector-Agnostic Project Scope and Expansion Strategy](SECTOR_AGNOSTIC_PROJECT_SCOPE.md) and decision D-017. The 13 disciplines organise knowledge, but practical work may progress alongside the curriculum.
 
 Use the [Practical Build and Sector Transfer Method](PRACTICAL_BUILD_AND_SECTOR_TRANSFER.md):
 
-- Begin with a real problem in the agricultural pilot path.
+- For the current phase, begin with a real problem in the agricultural pilot path. When expansion is justified, use the same foundation to investigate a real problem in the next sector.
 - Study the concepts needed to understand and address it.
 - Define requirements, capabilities and acceptance conditions.
 - Discover and assess existing solutions before considering custom development.
