@@ -2,6 +2,10 @@
 
 Welcome to **Agentic AI Engineering**.
 
+**This is a cross-sector project for all industries.** We are building one reusable engineering foundation across the 13 disciplines. Agriculture is the first practical pilot and the current focus; after it is running, we will apply the same foundation to other sectors such as healthcare, real estate and mining, with the domain-specific adaptation and validation each requires.
+
+Read the [Sector-Agnostic Project Scope and Expansion Strategy](docs/SECTOR_AGNOSTIC_PROJECT_SCOPE.md) for the explicit scope and expansion plan.
+
 This repository preserves the learning path, practical pilot work, solution research, engineering decisions and progress so work can continue consistently across sessions and tools.
 
 ## Current position
@@ -20,7 +24,9 @@ This repository preserves the learning path, practical pilot work, solution rese
 
 ## Practical project direction
 
-This is not a theory-only curriculum. Agriculture is the first pilot path. We will connect lessons to real capability needs, discover and combine existing solutions, test working methods and build custom components only when a genuine gap is demonstrated. Validated principles will be assessed for transfer to other sectors—including real estate, mining and healthcare—with sector-specific adaptation and validation.
+This is not a theory-only curriculum. It is also not an agriculture-only project: the shared engineering foundation is intended for use across sectors. Agriculture is the first pilot, not the final or exclusive domain. After the agricultural capability is running, the plan is to apply the same foundation to other sectors one justified use case at a time, adapting and validating each domain's own requirements.
+
+ Agriculture is the first pilot path. We will connect lessons to real capability needs, discover and combine existing solutions, test working methods and build custom components only when a genuine gap is demonstrated. Validated principles will be assessed for transfer to other sectors—including real estate, mining and healthcare—with sector-specific adaptation and validation.
 
 Read the [Practical Build and Sector Transfer Method](docs/PRACTICAL_BUILD_AND_SECTOR_TRANSFER.md), the [Reusable Skills and Procedural Knowledge principle](docs/REUSABLE_SKILLS_AND_PROCEDURAL_KNOWLEDGE.md), the [Web Data Acquisition and Scraping guidance](docs/WEB_DATA_ACQUISITION_AND_SCRAPING.md), and the [Social Platform Intelligence and Data Access guidance](docs/SOCIAL_PLATFORM_INTELLIGENCE_AND_DATA_ACCESS.md), alongside the [provisional Agricultural Pilot Charter](docs/practical-pilot/AGRICULTURAL_PILOT_CHARTER.md), and the [Agricultural Pilot Discovery Register](docs/practical-pilot/DISCOVERY_REGISTER.md).
 
