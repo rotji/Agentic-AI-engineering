@@ -1,6 +1,6 @@
 # Discipline 2 — Reasoning and Planning
 
-**Status:** In progress; Chapters 1–3 complete; Chapter 4 in progress (4.1–4.3 covered).
+**Status:** In progress; Chapters 1–4 complete; Chapter 5 in progress (5.1 next).
 
 ## 1. Purpose
 
@@ -76,8 +76,8 @@ Planned subsections:
 - **4.1 Problem and Environment Representation:** Covered.
 - **4.2 Current State, Goal State and State Changes:** Covered.
 - **4.3 Actions, Preconditions and Effects:** Covered.
-- **4.4 Constraints, Resources, Time and Dependencies**
-- **4.5 State Spaces, Trees and Graphs as Planning Representations**
+- **4.4 Constraints, Resources, Time and Dependencies:** Covered.
+- **4.5 State Spaces, Trees and Graphs as Planning Representations:** Covered.
 
 ### Chapter 5 — Task Decomposition and Hierarchical Planning
 
@@ -204,6 +204,6 @@ Where useful, exercises will ask the learner to formulate goals, decompose tasks
 
 ## 7. Current continuation point
 
-**Discipline 2 → Chapter 4 → 4.4 Constraints, Resources, Time and Dependencies.**
+**Discipline 2 → Chapter 5 → 5.1 From Objectives to Subgoals.**
 
-Chapters 1–3 are complete. Chapter 4 is in progress; subsections 4.1–4.3 are covered.
+Chapters 1–3 and Chapter 4 (subsections 4.1–4.5) are complete.
