@@ -1,6 +1,6 @@
 # Agentic AI Engineering
 
-A practical learning, research and engineering journey exploring how to design, assemble, build, govern, evaluate, operate and improve agentic AI systems—and transfer validated capabilities across sectors.
+A cross-sector practical learning, research and engineering programme developing a reusable foundation for designing, assembling, building where justified, governing, evaluating, operating and improving agentic AI systems across industries. Agriculture is the first practical pilot—not the project's limit.
 
 ## Start here
 
@@ -17,6 +17,12 @@ Read [START_HERE.md](START_HERE.md) for the project entry point and documentatio
 - **Current chapter:** Chapter 4 — Representing Problems, States and Actions (4.1–4.3 covered).
 - **Next learning step:** Chapter 4.4 — Constraints, Resources, Time and Dependencies.
 - **Practical direction:** Agriculture is the first pilot path; five candidate information sources have received desk assessment; underlying data and user needs remain to be validated.
+
+## Project scope
+
+**This project is for all sectors.** The 13-discipline engineering foundation is intended to be reusable across agriculture, healthcare, real estate, mining and other industries. Agriculture is our first practical pilot and current focus. Once that work is running and its reusable capabilities are understood, we will apply the same foundation to other sectors, adapting and independently validating domain-specific requirements rather than copying agricultural assumptions.
+
+- [Sector-Agnostic Project Scope and Expansion Strategy](docs/SECTOR_AGNOSTIC_PROJECT_SCOPE.md)
 
 ## Practical operating method
 
@@ -56,7 +62,9 @@ Learn the relevant concepts, discover existing solutions, assemble suitable capa
 - [Continuation guide](docs/CONTINUATION_GUIDE.md)
 - [Changelog](docs/CHANGELOG.md)
 
-## Scope note
+## Scope and technology note
+
+The project is cross-sector; agriculture is the first practical pilot, not the full scope. See the [Sector-Agnostic Project Scope and Expansion Strategy](docs/SECTOR_AGNOSTIC_PROJECT_SCOPE.md).
 
 The curriculum is technology-neutral. Tools and technologies are investigated when a specific learning or design requirement makes them relevant, not simply because they are mentioned or advertised. Blockchain is not assumed to be a compulsory component of agentic AI.
 
