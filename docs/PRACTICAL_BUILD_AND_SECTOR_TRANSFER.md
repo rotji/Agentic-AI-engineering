@@ -2,6 +2,7 @@
 
 **Status:** Active project operating method  
 **Applies to:** All 13 disciplines and all sector pilots
+**Project scope:** Cross-sector; agriculture is the first practical pilot, not the exclusive domain
 
 ## 1. Purpose
 
@@ -10,6 +11,12 @@ Agentic AI Engineering is not a theory-only course. It is a practical learning, 
 The project will continue theoretical exploration, but theory will be learned in context and connected to practical work. We will not postpone all practical building until all 13 disciplines have been completed.
 
 ## 2. Pilot and expansion strategy
+
+### Cross-sector scope
+
+This engineering programme is intended for application across sectors. The shared 13-discipline foundation, methods and validated engineering patterns should be reusable where requirements support their use. Agriculture is the first practical pilot and the current focus; it is not the permanent scope or an agriculture-only product direction.
+
+The intended sequence is to establish and run the agricultural practical capability first, then apply the same shared foundation to other sectors as justified by real problems and opportunities. We do not intend to rebuild the engineering foundation for each sector, nor to copy the agricultural implementation unchanged. Each new sector requires its own discovery, adaptation and validation.
 
 ### Agriculture is the first pilot path
 
@@ -160,4 +167,4 @@ When a practical task needs a capability:
 
 **Learn what is needed, discover what already exists, assemble what works, build what is genuinely missing, validate the result, and transfer only what evidence supports.**
 
-Agriculture is the first pilot path; it is not the limit of the project. The longer-term objective is to develop reusable engineering capabilities and principles that can be adapted responsibly across sectors.
+The project is for all sectors. Agriculture is the first pilot and current practical focus. Once the agricultural capability is running, apply the same shared engineering foundation to other sectors one justified use case at a time. Reuse the common engineering methods and capabilities; adapt and independently validate each sector's domain-specific data, workflows, regulation, risks and controls. The goal is a reusable cross-sector foundation, not one universal implementation that assumes every industry works the same way.
