@@ -9,7 +9,7 @@ Before continuing a session:
 3. Continue from the next unfinished subsection.
 4. Do not repeat completed lessons unless the user asks to revisit or deepen them.
 
-Current continuation point: **Discipline 2 → Chapter 4 → 4.4 Constraints, Resources, Time and Dependencies.** Chapters 1–3 are complete; Chapter 4.1–4.3 are covered.
+Current continuation point: **Discipline 2 → Chapter 5 → 5.1 From Objectives to Subgoals.** Chapters 1–3 and Chapter 4 (4.1–4.5) are complete.
 
 ## 2. Document a lesson
 
