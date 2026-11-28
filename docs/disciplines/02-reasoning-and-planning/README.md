@@ -84,7 +84,7 @@ Planned subsections:
 Learn how to turn a broad objective into smaller, manageable and related parts.
 
 Planned subsections:
-- **5.1 From Objectives to Subgoals**
+- **5.1 From Objectives to Subgoals:** Covered.
 - **5.2 Task Decomposition Methods**
 - **5.3 Task Ordering, Dependencies and Parallel Activities**
 - **5.4 Hierarchical Plans and Levels of Abstraction**
@@ -204,6 +204,6 @@ Where useful, exercises will ask the learner to formulate goals, decompose tasks
 
 ## 7. Current continuation point
 
-**Discipline 2 → Chapter 5 → 5.1 From Objectives to Subgoals.**
+**Discipline 2 → Chapter 5 → 5.2 Task Decomposition Methods.**
 
-Chapters 1–3 and Chapter 4 (subsections 4.1–4.5) are complete.
+Chapters 1–3 and Chapter 4 (subsections 4.1–4.5) are complete. Chapter 5.1 is covered.
