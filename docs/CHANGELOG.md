@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-11-28 — Make the cross-sector project scope explicit
+
+- Explicitly defined Agentic AI Engineering as a project for all sectors, not an agriculture-only programme.
+- Clarified that the 13-discipline curriculum and shared engineering methods form the reusable foundation across industries.
+- Confirmed agriculture as the first practical pilot and current execution focus; the immediate priority is to get that capability running and validate it.
+- Recorded the intended next phase: apply the same foundation to other sectors such as healthcare, real estate and mining, one justified use case at a time.
+- Distinguished reusable engineering foundations from sector-specific entities, data, workflows, regulation, evidence standards, safety controls and validation.
+- Clarified that cross-sector reuse does not promise one universal implementation or justify copying agricultural assumptions unchanged.
+- Created the dedicated Sector-Agnostic Project Scope and Expansion Strategy document and recorded decision D-017.
+- Updated the repository entry points, overview, current state, practical method, agricultural relationship and continuation guide.
+
 ## 2026-11-28 — Real-time capability when justified
 
 - Established a conditional architecture principle: selected sources and workflows may support real-time or near-real-time updates when a demonstrated decision need justifies the cost and complexity.
