@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-28 — Complete Discipline 2 Chapter 4
+
+- Documented subsection 4.4, covering hard and soft constraints, resource availability and capacity, renewable and consumable resources, time and information freshness, task dependencies, combined feasibility and dependency cycles.
+- Documented subsection 4.5, covering state spaces, nodes, edges, transitions, trees, graphs, paths, branching, depth, cycles, path evaluation, search approaches and partial observability.
+- Marked Chapter 4 subsections 4.1–4.5 complete and updated the Discipline 2 learning sequence.
+- Updated the current state and continuation guide. The next learning point is Discipline 2, Chapter 5.1 — From Objectives to Subgoals.
+
 ## 2026-11-28 — Make the cross-sector project scope explicit
 
 - Explicitly defined Agentic AI Engineering as a project for all sectors, not an agriculture-only programme.
