@@ -23,6 +23,8 @@ After a chapter or subsection is covered:
 - Add a concise entry to [Changelog](CHANGELOG.md) when the project state or documentation materially changes.
 - Update [README](../README.md) or [Start Here](../START_HERE.md) only when navigation or top-level status changes.
 
+**Lesson-to-value execution rule:** Do not wait for all 13 disciplines or the full curriculum to finish before practical work begins. Learning and practical validation run in parallel. Keep each chat lesson focused on the essential concept, a relevant project application, and one bounded action that can produce evidence, a useful deliverable, a decision or a tested capability. Where appropriate, state who could benefit and what would need to be true before an earning route is considered validated. The user-facing explanation should be concise and action-oriented; the repository preserves the fuller reference material. Practical actions must follow existing project registers, authority limits, contact controls and evidence standards. Never invent progress, duplicate outreach, or treat a proposed service or earning mechanism as validated.
+
 ## 3. Integrate learning with practical building
 
 The project is not a theory-only course. It is explicitly cross-sector: agriculture is the first practical pilot and current focus, not the limit. The intended sequence is to get the agricultural capability running, then apply the same shared engineering foundation to other sectors through independently validated adaptations. See [Sector-Agnostic Project Scope and Expansion Strategy](SECTOR_AGNOSTIC_PROJECT_SCOPE.md) and decision D-017. The 13 disciplines organise knowledge, but practical work may progress alongside the curriculum.
