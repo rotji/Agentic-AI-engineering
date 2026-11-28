@@ -8,9 +8,13 @@ Agentic AI Engineering
 
 ## Project operating direction
 
+**Project scope: all sectors.** Agentic AI Engineering is a cross-sector engineering programme developing a shared, reusable foundation for agentic systems across industries. It is not an agriculture-only project. Agriculture is the first practical pilot and current focus. Once the agricultural capability is running and its reusable lessons are understood, the same foundation will be applied to other sectors such as healthcare, real estate and mining, with independent domain adaptation and validation.
+
+See [Sector-Agnostic Project Scope and Expansion Strategy](SECTOR_AGNOSTIC_PROJECT_SCOPE.md) and decision [D-017](DECISIONS.md#d-017-establish-agentic-ai-engineering-as-a-cross-sector-foundation).
+
 Agentic AI Engineering is a practical learning and building journey, not a theory-only course. The 13 disciplines remain the knowledge structure, while learning, solution discovery, assembly, testing and improvement proceed together.
 
-**Agriculture is the first practical pilot path.** We will investigate real needs, discover existing solutions, combine what is suitable and build only where an important gap is demonstrated. Working principles and capabilities will then be assessed for transfer to real estate, mining, healthcare and other sectors. Transfer requires sector-specific adaptation and independent validation; agricultural assumptions and controls must not be copied blindly.
+**Agriculture is the first practical pilot path, not the project boundary.** We will investigate real needs, discover existing solutions, combine what is suitable and build only where an important gap is demonstrated. After the agricultural capability is running, the same shared engineering foundation will be applied to other sectors as justified. Transfer requires sector-specific adaptation and independent validation; agricultural assumptions and controls must not be copied blindly.
 
 See [Practical Build and Sector Transfer Method](PRACTICAL_BUILD_AND_SECTOR_TRANSFER.md).
 
