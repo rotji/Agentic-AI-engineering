@@ -10,7 +10,7 @@ The **Agricultural Ecosystem Intelligence** work is the first practical applicat
 - **Agentic AI Engineering** develops reusable engineering understanding: concepts, methods, architecture principles, capability assessments, experiments, evaluation methods and lessons that can apply across sectors.
 - **Agricultural Ecosystem Intelligence** applies those capabilities to a real economic domain. Its operational work concerns agricultural sources, market observations, evidence, counterparties, opportunities, decisions, outreach and measurable participation outcomes.
 
-Agriculture is the first practical domain, not the permanent limit of the engineering programme. Reusable principles may later be assessed in other sectors, with independent domain adaptation and validation.
+The engineering programme is explicitly cross-sector and intended for all industries where a validated need exists. Agriculture is the first practical domain and current focus, not the permanent limit. Once the agricultural capability is running and its reusable lessons are understood, the same shared engineering foundation will be applied to other sectors—including healthcare, real estate, mining and others—with independent domain adaptation and validation. The agriculture relationship described here is the first pilot relationship, not the full scope of Agentic AI Engineering.
 
 ## 2. Two repositories, two sources of truth
 
@@ -19,7 +19,7 @@ Agriculture is the first practical domain, not the permanent limit of the engine
 | [Agentic-AI-engineering](https://github.com/rotji/Agentic-AI-engineering) | The 13-discipline curriculum; reusable engineering knowledge; architecture and governance principles; capability and tool evaluations; experiments; validated patterns; cross-sector transfer lessons | Daily agricultural observations, live opportunity registers, outreach history or operational market records |
 | [agricultural-intelligence-ecosystem](https://github.com/rotji/agricultural-intelligence-ecosystem) | Agricultural programme scope; operational workstreams; source and evidence records; market observations; producer/buyer relationships; opportunity and action registers; outreach and decisions | The full agentic AI curriculum or general engineering theory already maintained in the engineering repository |
 
-The agricultural repository remains the operational source of truth for agricultural work. This repository remains the source of truth for reusable engineering learning. Link across repositories when a durable connection matters; do not copy entire registers or duplicate daily briefs.
+The agricultural repository remains the operational source of truth for agricultural work. This repository remains the source of truth for reusable engineering learning and the cross-sector foundation. Future sector pilots may maintain their own operational repositories and records. Link across repositories when a durable connection matters; do not copy entire registers or duplicate daily briefs.
 
 ## 3. The daily agricultural brief is the current practical operating workflow
 
