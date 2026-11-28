@@ -10,7 +10,9 @@ The objective is to build durable understanding through a practical engineering 
 
 ## 2. Scope
 
-The project covers 13 connected disciplines:
+**Sector scope: all sectors.** Agentic AI Engineering is intended to provide a reusable engineering foundation for agentic systems across industries and domains—not a solution limited to agriculture. Potential application areas include agriculture, healthcare, real estate, mining, manufacturing, energy, finance, commerce, logistics, education, public services and other sectors where a validated need exists. This list is illustrative, not a commitment to build a system for every industry.
+
+The project covers 13 connected engineering disciplines:
 
 1. Agent Architecture and Design
 2. Reasoning and Planning
@@ -45,9 +47,9 @@ Reusable Skills are treated as a cross-cutting design capability, not a fourteen
 
 The 13 disciplines provide the knowledge structure, but they are not a theory-only sequence that must be completed before implementation begins. Learning, solution discovery, pilot assembly, testing and improvement proceed together. We study theory in context and deepen it when practical problems require it.
 
-Agriculture is the first practical pilot path. It will be used to identify real needs, discover existing solutions, assemble capabilities, test working methods and identify genuine gaps. The pilot is a practical direction, not a claim that a final product architecture or successful operation already exists.
+Agriculture is the first practical pilot and the current execution focus—not the boundary of this project. We will use it to identify real needs, discover existing solutions, assemble capabilities, test working methods and establish what works in practice. The immediate aim is to get the agricultural capability running and validate its operation.
 
-When a capability or principle is supported by evidence in agriculture, we will examine its applicability to other sectors such as real estate, mining and healthcare. We will transfer validated principles, not blindly copy sector-specific data models, decision rules, autonomy levels or controls. Each sector requires its own evidence, workflow and risk assessment.
+After that work is running and its reusable lessons are understood, we intend to apply the same shared 13-discipline engineering foundation to other sectors, including real estate, mining, healthcare and additional domains selected through real needs. We will reuse the common engineering foundation rather than start from zero for each industry. Each sector will still require its own problem discovery, domain model, data and evidence standards, workflows, regulatory and safety controls, and independent validation. We transfer validated engineering principles—not agricultural assumptions or implementations unchanged.
 
 See [Practical Build and Sector Transfer Method](PRACTICAL_BUILD_AND_SECTOR_TRANSFER.md) for the operating method the [provisional Agricultural Pilot Charter](practical-pilot/AGRICULTURAL_PILOT_CHARTER.md), and the [Agricultural Pilot Discovery Register](practical-pilot/DISCOVERY_REGISTER.md) for recording discovery evidence.
 
@@ -58,7 +60,7 @@ The project has two connected end goals:
 1. **Engineering competence:** develop the ability to understand, design, assemble, build where justified, govern, evaluate, operate and improve agentic AI systems across the 13 disciplines.
 2. **Demonstrated practical capability:** use the agricultural pilot to identify a real problem and deliver at least one bounded, tested end-to-end capability or workflow that produces useful, evidence-supported results.
 
-The longer-term direction is to identify which validated principles and components can responsibly be adapted to other sectors. A successful result does not have to be a large autonomous multi-agent platform. It may be a well-designed workflow combining existing services, automation, human review and a small amount of custom software. The solution form must follow the demonstrated need.
+The long-term direction is a reusable engineering foundation that can be applied across sectors. Agriculture is the first practical validation path; after it is running, we will expand to other sectors through deliberate, independently validated adaptations. A successful result does not have to be a large autonomous multi-agent platform. It may be a well-designed workflow combining existing services, automation, human review and a small amount of custom software. The solution form must follow the demonstrated need.
 
 **What is not yet finalised:** the first pilot use case, its initial geographic and product scope, intended users or beneficiaries, acceptance criteria, source set and final deliverable. These must be defined through practical problem discovery and evidence, not assumed in advance. The wider agricultural programme must not be confused with the deliberately smaller first pilot.
 
@@ -85,4 +87,4 @@ The Agricultural Ecosystem Intelligence programme is the first practical applica
 
 The scheduled agricultural daily brief is the current human-supervised workflow through which some of the engineering ideas are being applied. It supplies real operational requirements and examples, but a scheduled brief must not be mistaken for a fully engineered autonomous agentic system. Persistence, connector coverage, verification, reliable record updates, execution and recovery each require separate evidence and testing.
 
-Use the dedicated [relationship document](AGRICULTURAL_INTELLIGENCE_ENGINEERING_RELATIONSHIP.md) for the full boundary, learning-to-application method, maturity progression and maintenance rules. The [agricultural repository](https://github.com/rotji/agricultural-intelligence-ecosystem) remains authoritative for operational agricultural records.
+The agricultural relationship is one instance of the wider cross-sector strategy, not a narrowing of the engineering project's scope. Use the [Sector-Agnostic Project Scope and Expansion Strategy](SECTOR_AGNOSTIC_PROJECT_SCOPE.md) for the overall direction and the dedicated [agricultural relationship document](AGRICULTURAL_INTELLIGENCE_ENGINEERING_RELATIONSHIP.md) for the current pilot boundary, learning-to-application method, maturity progression and maintenance rules. The [agricultural repository](https://github.com/rotji/agricultural-intelligence-ecosystem) remains authoritative for operational agricultural records.
