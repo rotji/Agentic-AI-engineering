@@ -189,3 +189,21 @@ This file records decisions that shape the learning project. It is not a list of
 
 **Status:** Active conditional design principle; implementation deferred pending a validated use case.
 
+## D-017 — Establish Agentic AI Engineering as a cross-sector foundation
+
+**Decision:** Define Agentic AI Engineering as a cross-sector learning, research and engineering programme intended to develop a reusable foundation for designing, assembling, building where justified, governing, evaluating, operating and improving agentic AI systems across all sectors where validated needs exist. It is not an agriculture-only project.
+
+**First pilot and sequence:** Agriculture is the first practical pilot and current execution focus. The immediate priority is to get the agricultural capability running and validate it. Once it is running and its reusable lessons are understood, apply the same shared engineering foundation to other sectors, one justified use case or sector at a time.
+
+**Shared foundation:** Preserve and reuse the 13-discipline curriculum, engineering methods, architecture principles, governance patterns, reusable capabilities and validated lessons. The intention is to avoid rebuilding the common engineering foundation from zero for every industry.
+
+**Sector adaptation:** Reuse does not mean copying one implementation unchanged. Each sector requires its own problem discovery, entities and domain model, data sources, evidence standards, workflows, user and professional roles, regulations, privacy and safety controls, risk assessment, permissions and independent acceptance testing.
+
+**Scope examples:** Agriculture, healthcare, real estate, mining, manufacturing, energy, finance, commerce, logistics, education, public services and other domains are within the intended scope where real needs and feasible opportunities justify work. The list is illustrative, not a commitment to build for every sector.
+
+**Boundary:** This decision does not promise one universal agent platform, data model, workflow or control scheme for all industries. It establishes a reusable engineering foundation with sector-specific adaptations. High-consequence domains require relevant expertise and stronger domain-specific validation.
+
+**Reason:** The purpose of the engineering project is to develop transferable competence and capabilities, not to solve only one industry's problems. Agriculture provides the first practical environment for grounding and testing the foundation before expanding.
+
+**Status:** Active project-scope decision.
+
