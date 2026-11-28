@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-28 — Start practical value creation alongside Chapter 5
+
+- Covered Discipline 2, Chapter 5.1 — From Objectives to Subgoals.
+- Added a worked decomposition of the existing seed-supplier investigation, linking subgoals to evidence and acceptance conditions.
+- Established the lesson-to-value execution rule: practical validation runs alongside the curriculum; lessons should produce a bounded action or useful deliverable where justified.
+- Clarified that useful outputs, validated user demand, legal permission and confirmed compensation are separate milestones.
+- Updated Discipline 2 navigation, current state and continuation guidance. Next lesson: Chapter 5.2 — Task Decomposition Methods.
+
 ## 2026-11-28 — Complete Discipline 2 Chapter 4
 
 - Documented subsection 4.4, covering hard and soft constraints, resource availability and capacity, renewable and consumable resources, time and information freshness, task dependencies, combined feasibility and dependency cycles.
