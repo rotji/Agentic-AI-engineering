@@ -112,3 +112,16 @@ When engineering study produces a method relevant to agriculture, explain the me
 The relationship does not change the curriculum order or current learning position. Continue **Discipline 2 — Reasoning and Planning, Chapter 5.2: Task Decomposition Methods**. Chapter 4 (4.1–4.5) and Chapter 5.1 are covered. Use the agricultural daily brief as a live example when it helps explain constraints, limited resources, action priority, dependencies and feasible plans.
 
 The first agricultural use case, its bounded scope, users, acceptance criteria and end-to-end capability remain subject to practical discovery and validation. No final production architecture or autonomous implementation is approved by this relationship document.
+
+
+## 11. Two-repository update routing protocol
+
+The detailed [Two-Repository Update Routing Protocol](TWO_REPOSITORY_UPDATE_ROUTING.md) determines which repository to update and when. Its controlling rule is: **update the repository that owns the information; update both only when the change has a real consequence for both, and record different information in each.**
+
+In summary:
+- Engineering curriculum, reusable methods, architecture, capability assessments and transferable lessons belong in Agentic AI Engineering.
+- Agricultural evidence, commodity and entity records, opportunities, actions, outreach, operational decisions, and Agricultural Intelligence Network publishing records belong in Agricultural Intelligence Ecosystem.
+- When an engineering method is tested in agriculture, preserve the real case and outcome in the agricultural repository and the reusable method and evaluation lesson in the engineering repository.
+- Temporary discussion, routine briefs with no durable change and unapproved ideas do not automatically require repository updates.
+
+Use the protocol's decision test, social-media routing rules and session-end checklist before committing changes.
