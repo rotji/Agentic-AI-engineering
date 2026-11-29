@@ -1,11 +1,11 @@
 # Agricultural Intelligence and Agentic AI Engineering Relationship
 
 **Status:** Active project relationship and operating decision  
-**Last reviewed:** 2026-11-28
+**Last reviewed:** 2026-11-29
 
 ## 1. Purpose of this relationship
 
-The **Agricultural Ecosystem Intelligence** work is the first practical application and validation path for the **Agentic AI Engineering** learning programme. The two projects are connected, but they are not the same project and must retain separate responsibilities and records.
+The **Agricultural Ecosystem Intelligence** work is the first practical application and validation path for the **Agentic AI Engineering** learning programme. The two projects are connected, but they are not the same project and must retain separate responsibilities and records. The agricultural programme now also has a public-facing identity and distribution layer: **Agricultural Intelligence Network**, initially using Facebook and LinkedIn. That change affects how agricultural research is communicated and how contributors are discovered; it does not change the ownership of the engineering curriculum or require a repository merger.
 
 - **Agentic AI Engineering** develops reusable engineering understanding: concepts, methods, architecture principles, capability assessments, experiments, evaluation methods and lessons that can apply across sectors.
 - **Agricultural Ecosystem Intelligence** applies those capabilities to a real economic domain. Its operational work concerns agricultural sources, market observations, evidence, counterparties, opportunities, decisions, outreach and measurable participation outcomes.
@@ -17,15 +17,15 @@ The engineering programme is explicitly cross-sector and intended for all indust
 | Repository | Owns | Does not own |
 |---|---|---|
 | [Agentic-AI-engineering](https://github.com/rotji/Agentic-AI-engineering) | The 13-discipline curriculum; reusable engineering knowledge; architecture and governance principles; capability and tool evaluations; experiments; validated patterns; cross-sector transfer lessons | Daily agricultural observations, live opportunity registers, outreach history or operational market records |
-| [agricultural-intelligence-ecosystem](https://github.com/rotji/agricultural-intelligence-ecosystem) | Agricultural programme scope; operational workstreams; source and evidence records; market observations; producer/buyer relationships; opportunity and action registers; outreach and decisions | The full agentic AI curriculum or general engineering theory already maintained in the engineering repository |
+| [agricultural-intelligence-ecosystem](https://github.com/rotji/agricultural-intelligence-ecosystem) | Agricultural programme scope; operational workstreams; source and evidence records; market observations; producer/buyer relationships; opportunity and action registers; outreach, publication links and agricultural decisions; public identity and editorial strategy for Agricultural Intelligence Network | The full agentic AI curriculum or general engineering theory already maintained in the engineering repository |
 
-The agricultural repository remains the operational source of truth for agricultural work. This repository remains the source of truth for reusable engineering learning and the cross-sector foundation. Future sector pilots may maintain their own operational repositories and records. Link across repositories when a durable connection matters; do not copy entire registers or duplicate daily briefs.
+The agricultural repository remains the operational source of truth for agricultural work, including its public editorial strategy and publication records. This repository remains the source of truth for reusable engineering learning and the cross-sector foundation. Facebook and LinkedIn are distribution and audience-development channels, not sources of canonical project state. Their posts and responses may create leads; the agricultural evidence register and investigation process determine what is accepted as evidence. Future sector pilots may maintain their own operational repositories and records. Link across repositories when a durable connection matters; do not copy entire registers or duplicate daily briefs.
 
 ## 3. The daily agricultural brief is the current practical operating workflow
 
-The scheduled Agricultural Ecosystem Intelligence Daily Brief is an active, human-supervised way to apply the programme's ideas to ongoing work. Its purpose is to identify evidence-backed developments and realistic participation routes, prioritise a practical next action, and maintain continuity across the agricultural workstreams.
+The scheduled Agricultural Ecosystem Intelligence Daily Brief is an active, human-supervised way to apply the programme's ideas to ongoing work. The Agricultural Intelligence Network's Facebook and LinkedIn presence is the public communication and audience-development layer through which selected research can be shared and useful contributors discovered. Its initial editorial approach is investigative, intelligence-led and posts-first; video and documentary production are optional future formats, not current requirements. Its purpose is to identify evidence-backed developments and realistic participation routes, prioritise a practical next action, and maintain continuity across the agricultural workstreams.
 
-The brief's operating rules—source and evidence checks, opportunity qualification, continuity, action prioritisation, explicit uncertainty, outreach controls and limits on unnecessary work—are practical requirements that can be studied as engineering problems.
+The brief's operating rules—source and evidence checks, opportunity qualification, continuity, action prioritisation, explicit uncertainty, outreach controls and limits on unnecessary work—are practical requirements that can be studied as engineering problems. The public publishing workflow adds further engineering questions: research-to-publication traceability, source attribution, editorial review, privacy and copyright checks, publication approval, audience feedback capture, lead verification and correction handling. These are requirements to assess, not proof that a publishing automation or social listening system has been built.
 
 **Important maturity boundary:** a scheduled ChatGPT brief is not, by itself, proof that a fully engineered autonomous agentic system exists. The current workflow may use model reasoning, available tools, a scheduled prompt and human decisions, but persistent state, complete connector coverage, reliable register updates, independent verification and end-to-end execution must each be tested rather than assumed. The brief is therefore a real operating workflow and a requirements source, not evidence that the future integrated system has already been built.
 
@@ -57,6 +57,7 @@ These are learning and investigation links, not claims that the corresponding ca
 | Only one primary action should be selected for the day | Prioritisation, resource allocation, expected value, dependency management and stopping rules |
 | An email or external response arrives | Event-driven workflows, authorised tool use, human approval, exception handling and auditability |
 | A public claim is used to support a commercial decision | Evidence standards, corroboration, confidence calibration, risk-sensitive review and evaluation |
+| A research finding is prepared for Facebook or LinkedIn | Human review, publication authority, source attribution, privacy/copyright checks, audience feedback and correction traceability |
 
 A lesson becomes a reusable engineering principle only after its meaning, limitations and supporting evidence are documented. One successful example is not sufficient to establish universal validity.
 
@@ -79,6 +80,11 @@ Before adding continuous updates, establish the decision affected, acceptable da
 See [Real-Time and Event-Driven Capabilities](REAL_TIME_AND_EVENT_DRIVEN_CAPABILITIES.md). This records a future direction only; no real-time pipeline, webhook, streaming platform or always-on service has been selected or deployed.
 
 ## 8. Practical constraints and guardrails
+
+- Treat Facebook and LinkedIn as public communication channels, not unrestricted data sources or canonical storage. Follow platform terms and applicable rights for both publishing and collection.
+- Public posts, comments, reactions and private messages do not automatically establish demand, facts, transactions or partnerships. Verify contributions before using them as evidence or changing operational records.
+- Do not imply that social accounts have been created, verified, connected to an automation or actively publishing unless those steps have actually occurred.
+- Posts are the initial default format for the Agricultural Intelligence Network. Video production is optional and should be introduced only when a specific investigation and available resources justify it.
 
 - Keep the agricultural objective grounded in real needs and economic participation; do not equate collecting information with creating value.
 - Respect the agricultural brief's preference for no- or low-capital participation routes and do not imply guaranteed income.
@@ -103,6 +109,6 @@ When engineering study produces a method relevant to agriculture, explain the me
 
 ## 10. Immediate continuation
 
-The relationship does not change the curriculum order or current learning position. Continue **Discipline 2 — Reasoning and Planning, Chapter 4.4: Constraints, Resources, Time and Dependencies**. Use the agricultural daily brief as a live example when it helps explain constraints, limited resources, action priority, dependencies and feasible plans.
+The relationship does not change the curriculum order or current learning position. Continue **Discipline 2 — Reasoning and Planning, Chapter 5.2: Task Decomposition Methods**. Chapter 4 (4.1–4.5) and Chapter 5.1 are covered. Use the agricultural daily brief as a live example when it helps explain constraints, limited resources, action priority, dependencies and feasible plans.
 
 The first agricultural use case, its bounded scope, users, acceptance criteria and end-to-end capability remain subject to practical discovery and validation. No final production architecture or autonomous implementation is approved by this relationship document.
