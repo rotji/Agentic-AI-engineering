@@ -32,7 +32,7 @@ See [Web Data Acquisition and Scraping](WEB_DATA_ACQUISITION_AND_SCRAPING.md). T
 
 ## Cross-cutting capability — social platform intelligence
 
-Social platforms are now documented as candidate sources for public market signals, announcements, supply/demand indications and voluntary submissions. Access is platform-specific: official APIs, approved research access, licensed providers, authorised business inboxes and manual review are possible routes. Public posts are not automatically verified facts, and private chats/groups must not be treated as unrestricted source material.
+Social platforms have two distinct potential roles in the agricultural pilot: (1) governed source channels for public market signals, announcements, supply/demand indications and voluntary submissions; and (2) public publishing and audience-engagement channels for the Agricultural Intelligence Network. Access for collection is platform-specific: official APIs, approved research access, licensed providers, authorised business inboxes and manual review are possible routes. Publishing on Facebook and LinkedIn does not grant unrestricted collection access. Public posts and audience responses are not automatically verified facts, and private chats/groups must not be treated as unrestricted source material.
 
 See [Social Platform Intelligence and Data Access](SOCIAL_PLATFORM_INTELLIGENCE_AND_DATA_ACCESS.md). Current access and cost barriers are documented; no social listening provider, API connector or collection pipeline has been selected or deployed.
 
@@ -349,6 +349,10 @@ Discipline 1 is complete for progression to the specialist disciplines. Chapters
 - Agriculture is the first practical pilot path; examples in lessons are not final implementation specifications or proof of tested capability.
 - The five autonomy levels are a project teaching framework, not a universal industry standard.
 
+## Public communication direction — agricultural pilot
+
+The agricultural programme's public-facing identity is **Agricultural Intelligence Network**. Facebook and LinkedIn are the initial distribution and audience-development channels. The editorial approach is investigative and intelligence-led, with posts as the initial default. Maps, diagrams, charts, photographs, reports and videos may be used when useful; video production is not a current requirement. This is a publishing and relationship-building layer of the agricultural pilot, not a new engineering discipline, not a third repository and not a replacement for the underlying evidence and operational registers. See [Agricultural Intelligence and Agentic AI Engineering Relationship](AGRICULTURAL_INTELLIGENCE_ENGINEERING_RELATIONSHIP.md) and the [agricultural public distribution strategy](https://github.com/rotji/agricultural-intelligence-ecosystem/blob/main/docs/PUBLIC_INTELLIGENCE_AND_DISTRIBUTION_STRATEGY.md).
+
 ## Next action
 
 - **Learning:** Continue with Discipline 2, Chapter 5.2 — Task Decomposition Methods.
@@ -361,4 +365,4 @@ Discipline 1 is complete for progression to the specialist disciplines. Chapters
 
 Agricultural Ecosystem Intelligence is the first practical application and validation path for this engineering programme. The repositories have distinct responsibilities and sources of truth. This repository records reusable engineering learning; the agricultural repository records operational agricultural intelligence. The scheduled daily brief is a human-supervised workflow and a source of practical requirements, not proof of a fully engineered autonomous system. See [Agricultural Intelligence and Agentic AI Engineering Relationship](AGRICULTURAL_INTELLIGENCE_ENGINEERING_RELATIONSHIP.md).
 
-The relationship does not change the curriculum continuation point: **Discipline 2 → Chapter 4.4 — Constraints, Resources, Time and Dependencies.** Track agricultural operational progress separately.
+The relationship does not change the curriculum continuation point: **Discipline 2 → Chapter 5.2 — Task Decomposition Methods.** Track agricultural operational progress and public publishing activity separately from curriculum progress.
