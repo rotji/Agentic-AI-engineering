@@ -1,6 +1,6 @@
 # Discipline 2 — Reasoning and Planning
 
-**Status:** In progress; Chapters 1–4 complete; Chapter 5 in progress (5.1 next).
+**Status:** In progress; Chapters 1–4 complete; Chapter 5 in progress (5.1 covered; 5.2 next).
 
 ## 1. Purpose
 
