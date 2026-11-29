@@ -9,7 +9,7 @@ Before continuing a session:
 3. Continue from the next unfinished subsection.
 4. Do not repeat completed lessons unless the user asks to revisit or deepen them.
 
-Current continuation point: **Discipline 2 → Chapter 5 → 5.1 From Objectives to Subgoals.** Chapters 1–3 and Chapter 4 (4.1–4.5) are complete.
+Current continuation point: **Discipline 2 → Chapter 5 → 5.2 Task Decomposition Methods.** Chapters 1–3 and Chapter 4 (4.1–4.5) are complete; Chapter 5.1 is covered.
 
 ## 2. Document a lesson
 
@@ -69,10 +69,10 @@ The repository is the durable project record. A conversation is a place to work 
 
 ## 6. Use the agricultural project as the practical application
 
-The [Agricultural Ecosystem Intelligence](https://github.com/rotji/agricultural-intelligence-ecosystem) programme is the first practical application of this engineering curriculum, not a replacement for it. Before changing either project's structure or duplicating records, consult [Agricultural Intelligence and Agentic AI Engineering Relationship](AGRICULTURAL_INTELLIGENCE_ENGINEERING_RELATIONSHIP.md).
+The [Agricultural Intelligence Ecosystem](https://github.com/rotji/agricultural-intelligence-ecosystem) is the first practical application of this engineering curriculum, not a replacement for it. The public identity is Agricultural Intelligence Network, initially using Facebook and LinkedIn for investigative, posts-first publishing and audience development. This is a communication layer within the agricultural project; it is not a third repository or a replacement for research and evidence governance. Before changing either project's structure or duplicating records, consult [Agricultural Intelligence and Agentic AI Engineering Relationship](AGRICULTURAL_INTELLIGENCE_ENGINEERING_RELATIONSHIP.md).
 
 Keep the records separate:
 - This repository: curriculum, reusable engineering knowledge, architecture principles, experiments and transferable lessons.
-- Agricultural repository: agricultural evidence, market observations, operational opportunities, actions, outreach and decisions.
+- Agricultural repository: agricultural evidence, market observations, operational opportunities, actions, outreach, publication records and sector-specific decisions.
 
 Use the daily brief as a live human-supervised workflow and requirements source. Do not describe it as a fully engineered autonomous system unless its persistence, access, verification, execution, approval and failure-handling capabilities have actually been tested. Connect lessons to agriculture when useful, but do not force every concept into an implementation. Preserve the next curriculum step independently of operational progress.
