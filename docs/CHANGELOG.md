@@ -500,3 +500,11 @@ Significant changes to the project's structure, curriculum, decisions and learni
 - Documented the start of Chapter 6 and subsection 6.1 Agent Identity.
 - Recorded key decisions on Agentic Governance, differentiated autonomy, technology selection, blockchain deferral and the agricultural intelligence example.
 - Set the next learning point to Chapter 6.2 Agent Roles.
+
+
+## 2026-11-29 — Establish two-repository update routing protocol
+
+- Added a clear ownership test for engineering-only, agriculture-only, cross-project and no-update work.
+- Defined when both repositories should be updated and how to cross-link without duplicating operational records.
+- Clarified routing for Agricultural Intelligence Network social publishing and for engineering work involving social-platform capabilities.
+- Added a standard classify, locate, preserve, write, cross-link, log, verify and report workflow.
