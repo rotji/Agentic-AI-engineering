@@ -14,8 +14,9 @@ Read [START_HERE.md](START_HERE.md) for the project entry point and documentatio
 - **Completed chapter:** Chapter 1 — Foundations of Reasoning and Planning (subsections 1.1–1.4).
 - **Completed chapter:** Chapter 2 — Goals, Instructions and Problem Formulation (subsections 2.1–2.5).
 - **Completed chapter:** Chapter 3 — Reasoning Patterns and Inference (subsections 3.1–3.5).
-- **Current chapter:** Chapter 4 — Representing Problems, States and Actions (4.1–4.3 covered).
-- **Next learning step:** Chapter 4.4 — Constraints, Resources, Time and Dependencies.
+- **Completed chapter:** Chapter 4 — Representing Problems, States and Actions (4.1–4.5 covered).
+- **Current chapter:** Chapter 5 — Task Decomposition and Hierarchical Planning (5.1 covered).
+- **Next learning step:** Chapter 5.2 — Task Decomposition Methods.
 - **Practical direction:** Agriculture is the first pilot path; five candidate information sources have received desk assessment; underlying data and user needs remain to be validated.
 
 ## Project scope
@@ -73,6 +74,8 @@ Agriculture is the first practical pilot path. It is where we will investigate n
 
 ## Relationship to the agricultural intelligence project
 
-The [Agricultural Ecosystem Intelligence](https://github.com/rotji/agricultural-intelligence-ecosystem) programme is the first practical application and validation path for this engineering journey. The projects have separate repositories and sources of truth: this repository owns reusable engineering learning; the agricultural repository owns operational agricultural evidence, opportunities, actions and outreach records. The scheduled daily brief is the current human-supervised operating workflow, not proof of a fully engineered autonomous system.
+The [Agricultural Intelligence Ecosystem](https://github.com/rotji/agricultural-intelligence-ecosystem) is the first practical application and validation domain for this cross-sector engineering programme. The repositories are deliberately connected but retain separate sources of truth: this repository owns reusable engineering knowledge and curriculum; the agricultural repository owns agriculture-specific research, evidence, opportunities, actions, outreach and operating records.
+
+The public-facing identity for the agricultural work is **Agricultural Intelligence Network**, initially distributed through Facebook and LinkedIn. Its current editorial approach is investigative, intelligence-led and posts-first. This public publishing layer belongs to the agricultural programme; it does not replace the underlying research system or create a third engineering repository. Public posts and audience responses can generate research leads, but the agricultural evidence process remains authoritative.
 
 Read the [Agricultural Intelligence and Agentic AI Engineering Relationship](docs/AGRICULTURAL_INTELLIGENCE_ENGINEERING_RELATIONSHIP.md) for responsibilities, the learning-to-application loop, maturity boundaries and maintenance rules.
