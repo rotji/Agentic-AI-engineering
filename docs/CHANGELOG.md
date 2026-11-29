@@ -1,3 +1,12 @@
+## 2026-11-29 — Reconcile engineering and agricultural project direction
+
+- Reconfirmed the two-repository model: Agentic AI Engineering owns reusable cross-sector engineering knowledge; Agricultural Intelligence Ecosystem owns agriculture-specific operational research and records.
+- Added Agricultural Intelligence Network's Facebook and LinkedIn presence as the agricultural programme's public publishing and audience-development layer.
+- Recorded the investigative, intelligence-led, posts-first editorial approach; video remains optional and is not a current production requirement.
+- Clarified that social publishing does not create a third repository, replace evidence governance or establish automated collection/publishing capability.
+- Updated the relationship bridge, project entry points and current-state documentation.
+- Reconciled the exact curriculum continuation point: Discipline 2, Chapter 5.2 — Task Decomposition Methods.
+
 # Changelog
 
 ## 2026-11-28 — Start practical value creation alongside Chapter 5
