@@ -207,3 +207,17 @@ This file records decisions that shape the learning project. It is not a list of
 
 **Status:** Active project-scope decision.
 
+
+## D-018 — Treat social publishing as the agricultural pilot's public distribution layer
+
+**Decision:** The Agricultural Intelligence Ecosystem will use **Agricultural Intelligence Network** as its public-facing identity, with Facebook and LinkedIn as the initial distribution and audience-development channels. The initial editorial approach is investigative, intelligence-led and posts-first. Reports, maps, diagrams, charts, photographs, audio, documentary features and video may be used when they serve a specific communication need; video is not a current requirement.
+
+**Project boundary:** This is a public communication and relationship-development layer within the agricultural programme. It does not replace the agricultural research, evidence, opportunity, action and decision system. It does not create a third project repository. The agricultural repository owns the editorial strategy, agricultural source/evidence records, investigation outcomes and publication references. This engineering repository owns only reusable engineering principles, capability requirements, experiments and lessons that emerge from that work.
+
+**Platform boundary:** Facebook and LinkedIn are distribution channels and may also expose public signals or voluntary contributions. Publishing access does not imply collection access. Platform terms, privacy, licensing, source provenance and evidence standards apply. Audience responses are leads until verified; engagement metrics are not proof of demand or commercial value.
+
+**Engineering boundary:** Research-to-publication workflows may create future requirements for human review, approval, attribution, privacy and copyright checks, feedback capture, correction handling and traceability. Do not select or build a publishing automation, social listening pipeline or agent unless a demonstrated requirement justifies it.
+
+**Reason:** Public channels can make investigations discoverable and create a wider network of contributors and potential beneficiaries, while preserving the agricultural intelligence system as the source of truth. Keeping the engineering and agricultural repositories separate avoids duplicate records and keeps reusable engineering knowledge distinct from sector-specific operations.
+
+**Status:** Active direction; account creation, platform configuration, publishing cadence and automation are not assumed complete.
