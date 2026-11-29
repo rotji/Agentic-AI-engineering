@@ -79,3 +79,6 @@ The [Agricultural Intelligence Ecosystem](https://github.com/rotji/agricultural-
 The public-facing identity for the agricultural work is **Agricultural Intelligence Network**, initially distributed through Facebook and LinkedIn. Its current editorial approach is investigative, intelligence-led and posts-first. This public publishing layer belongs to the agricultural programme; it does not replace the underlying research system or create a third engineering repository. Public posts and audience responses can generate research leads, but the agricultural evidence process remains authoritative.
 
 Read the [Agricultural Intelligence and Agentic AI Engineering Relationship](docs/AGRICULTURAL_INTELLIGENCE_ENGINEERING_RELATIONSHIP.md) for responsibilities, the learning-to-application loop, maturity boundaries and maintenance rules.
+
+
+**Repository update rules:** See [Two-Repository Update Routing Protocol](docs/TWO_REPOSITORY_UPDATE_ROUTING.md) before deciding where project work should be documented.
